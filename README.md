@@ -1,12 +1,11 @@
 # Local AI Agent
 
-A lightweight, local AI agent framework for running and managing AI models on your own machine.
+A lightweight, local AI agent for getting reviews for a pizza restaurant.
 
 ## Features
 
 - Run AI models locally
 - Modular architecture for easy extension
-- Simple API for integration
 - Privacy-focused: no cloud dependencies
 
 ## Getting Started
